@@ -1,5 +1,12 @@
 # Ueli
 
+> [!IMPORTANT]
+> **Ueli is no longer maintained.** After more than 10 years, I have decided to stop developing Ueli. Version 9.29.2 is the last release, and this repository is archived as of December 3, 2026. Read the full announcement in the [release notes](https://github.com/oliverschwendener/ueli/releases/tag/v9.29.2).
+>
+> Windows users might like [Ruedi](https://github.com/oliverschwendener/Ruedi), the spiritual successor of Ueli. Want to keep Ueli alive? Feel free to fork it.
+
+---
+
 Ueli is a cross-platform keystroke launcher.
 
 ![Screenshot Dark Windows](docs/example-screenshot.webp)
